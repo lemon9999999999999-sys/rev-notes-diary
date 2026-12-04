@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مذكراتي</string>
+    <string name="main_title">مذكراتي وملاحظاتي</string>
+    <string name="search_hint">ابحث في ملاحظاتك ومذكراتك…</string>
+    <string name="chip_all">الكل</string>
+    <string name="chip_notes">ملاحظات</string>
+    <string name="chip_diary">مذكرات</string>
+    <string name="empty_text">لا شيء هنا بعد ✍️\nاضغط على زر + لكتابة أول ملاحظة أو مذكرة</string>
+    <string name="title_hint">العنوان</string>
+    <string name="body_hint">اكتب هنا…</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="mood_label">كيف كان يومك؟</string>
+    <string name="color_label">لون البطاقة</string>
+    <string name="type_note">📝 ملاحظة</string>
+    <string name="type_diary">📔 مذكرة يومية</string>
+</resources>
