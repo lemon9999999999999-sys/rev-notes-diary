@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5B4BDB</color>
+    <color name="primary_dark">#4636C2</color>
+    <color name="accent">#FF8A3D</color>
+    <color name="bg">#F4F3FA</color>
+    <color name="text_main">#1E1B2E</color>
+    <color name="text_sub">#6B6880</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_soft">#D9D4FF</color>
+    <color name="divider">#E3E1EE</color>
+</resources>
